@@ -1,0 +1,14 @@
+/Users/pram/TransactionManager/bin/Debug/net8.0/TransactionManager
+/Users/pram/TransactionManager/bin/Debug/net8.0/TransactionManager.deps.json
+/Users/pram/TransactionManager/bin/Debug/net8.0/TransactionManager.runtimeconfig.json
+/Users/pram/TransactionManager/bin/Debug/net8.0/TransactionManager.dll
+/Users/pram/TransactionManager/bin/Debug/net8.0/TransactionManager.pdb
+/Users/pram/TransactionManager/obj/Debug/net8.0/TransactionManager.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pram/TransactionManager/obj/Debug/net8.0/TransactionManager.AssemblyInfoInputs.cache
+/Users/pram/TransactionManager/obj/Debug/net8.0/TransactionManager.AssemblyInfo.cs
+/Users/pram/TransactionManager/obj/Debug/net8.0/TransactionManager.csproj.CoreCompileInputs.cache
+/Users/pram/TransactionManager/obj/Debug/net8.0/TransactionManager.dll
+/Users/pram/TransactionManager/obj/Debug/net8.0/refint/TransactionManager.dll
+/Users/pram/TransactionManager/obj/Debug/net8.0/TransactionManager.pdb
+/Users/pram/TransactionManager/obj/Debug/net8.0/TransactionManager.genruntimeconfig.cache
+/Users/pram/TransactionManager/obj/Debug/net8.0/ref/TransactionManager.dll
